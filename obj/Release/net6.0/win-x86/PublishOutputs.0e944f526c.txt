@@ -1,0 +1,11 @@
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\FirstHomeworkGame.exe
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\appsettings.Development.json
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\appsettings.json
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\FirstHomeworkGame.dll
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\FirstHomeworkGame.deps.json
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\FirstHomeworkGame.runtimeconfig.json
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\FirstHomeworkGame.pdb
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\Microsoft.OpenApi.dll
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\צד שרת\GameServer\FirstHomeworkGame\obj\Release\net6.0\win-x86\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
